@@ -1,0 +1,87 @@
+<!-- HERO (bloque único — H1 + CTA + microcontexto) -->
+<section class="hero">
+  <div class="hero__container">
+    <h1 class="hero__title">Estás a un paso de tener que bajar precio (y aún puedes evitarlo)</h1>
+
+    <a class="btn-primary" href="#diagnostic-form">Quiero validar si mi anuncio aún se puede salvar</a>
+
+    <p class="hero__context">
+      Si mantienes tu anuncio como está, el mercado te va a empujar a ceder.
+      No es teoría — es el patrón que se repite en Valencia cuando un inmueble se enfría.
+    </p>
+  </div>
+</section>
+
+<!-- PROOF / AUTORIDAD BREVE -->
+<section class="proof">
+  <div class="proof__container">
+    <p class="proof__lead">
+      Llevo años viendo siempre la misma curva: ilusión → semanas planas → primer ajuste →
+      llamadas duras → bajada “porque no queda otra”. Estás justo antes de ese punto.
+    </p>
+  </div>
+</section>
+
+<!-- OFFER (qué haces y para qué) -->
+<section class="offer">
+  <div class="offer__container">
+    <h2 class="offer__title">Qué hacemos</h2>
+    <p class="offer__text">
+      Revisamos tu anuncio tal como está hoy y te decimos, en 24–48h, si todavía puedes corregir
+      el planteamiento para evitar una bajada de precio en la negociación.
+    </p>
+  </div>
+</section>
+
+<!-- SELECTION (exclusión suave — CL3) -->
+<section class="selection">
+  <div class="selection__container">
+    <p class="selection__text">
+      No analizo cualquier caso. Si el anuncio ya está “quemado”, el diagnóstico no aporta y no lo tomo.
+    </p>
+  </div>
+</section>
+
+<!-- CTA FINAL (repetición del CTA que lleva al formulario) -->
+<section class="cta">
+  <div class="cta__container">
+    <a class="btn-primary cta__btn" href="#diagnostic-form">Quiero validar si aún puedo evitar tener que bajar precio</a>
+  </div>
+</section>
+
+<!-- DIAGNOSTIC FORM (captura / OF1) -->
+<section id="diagnostic-form" class="diagnostic-form">
+  <div class="diagnostic-form__container">
+    <h3 class="diagnostic-form__title">Recibe tu diagnóstico puntual</h3>
+    <p class="diagnostic-form__subtitle">
+      Rellena los datos y te devolvemos un informe claro en 24–48h sobre si tu anuncio aún es rescatable.
+    </p>
+
+    <form class="diagnostic-form__form" action="#" method="post">
+      <label class="diagnostic-form__label" for="listingUrl">URL del anuncio publicado</label>
+      <input class="diagnostic-form__input" id="listingUrl" name="listingUrl" type="url" placeholder="https://idealista.com/..." required>
+
+      <label class="diagnostic-form__label" for="neighbourhood">Zona / barrio</label>
+      <input class="diagnostic-form__input" id="neighbourhood" name="neighbourhood" type="text" placeholder="Ej: Ruzafa, Ensanche..." required>
+
+      <label class="diagnostic-form__label" for="contact">WhatsApp o email de contacto</label>
+      <input class="diagnostic-form__input" id="contact" name="contact" type="text" placeholder="Ej: +34 6XX XXX XXX o correo@ejemplo.com" required>
+
+      <button class="btn-submit" type="submit">Quiero mi diagnóstico (24–48h)</button>
+
+      <p class="diagnostic-form__note">
+        No pedimos reunión para entregar el diagnóstico. Primero recibes el informe — luego decides.
+      </p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER CTA / CONFIRMATION -->
+<footer class="footer-cta">
+  <div class="footer-cta__container">
+    <p class="footer-cta__text">
+      Si tu anuncio ya llega a “agotamiento”, el informe no aporta. Si aún estás a tiempo, este diagnóstico puede ahorrarte miles de euros.
+    </p>
+    <a class="btn-secondary" href="#diagnostic-form">Comprobar mi anuncio</a>
+  </div>
+</footer>
